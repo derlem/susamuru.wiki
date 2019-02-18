@@ -1,1 +1,1 @@
-[Communication Plan]()
+[Communication Plan](https://github.com/derlem/susamuru/wiki/Communication-Plan)
