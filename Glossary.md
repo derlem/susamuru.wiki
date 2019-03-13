@@ -1,7 +1,14 @@
+# Glossary
 
-The following example [page](https://tr.wikipedia.org/wiki/Abadan_(anlam_ayrımı)) will be used in some of the following definitions.
+Here we define glossary items relevant to this project.
 
-**Abadan (anlam ayrımı)**
+## Example
+
+The following example will be used in some of the following definitions.
+
+***
+**Abadan (anlam ayrımı)**  
+see: [page](https://tr.wikipedia.org/wiki/Abadan_(anlam_ayrımı)) 
 
 Abadan, may have the following meanings according to Turkish Wikipedia (vikipedi):
 
@@ -19,8 +26,9 @@ Persons:
 * Nermin Abadan Unat, Türk yazar, çevirmen, hukukçu, sosyolog
 * Oğuz Abadan, Türk müzisyen (d. 1950, Ankara)
 * Yavuz Abadan, Türk anayasa profesörü (1905 Eskişehir/1967 Ankara)
+***
 
-Proposed Terms:
+## Glossary terms:
 
 * **Ambiguous term**: a term for which a Wikipedia disambiguation page exists. In the example above, *Abadan* is a an ambiguous term.
 * **Candidate term**: a term that may be **the intended meaning** for an occurrence of an ambiguous term within an context. In the above example, *Ayşegül Abadan*, *Oğuz Abadan*, *Abadan Havalimanı*, *Abadan, Çubuk* are candidate terms that are identified from Wikipedia disambiguation pages.
