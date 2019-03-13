@@ -4,7 +4,7 @@ Here we define glossary items relevant to this project.
 
 ## Example
 
-The following example will be used in some of the following definitions.
+The following example, which is retrieved from  Turkish Wikipedia (vikipedi), will serve as a reference to the glossary terms.
 
 ***
 **Abadan (anlam ayrımı)**  
