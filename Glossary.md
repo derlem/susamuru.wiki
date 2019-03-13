@@ -1,22 +1,26 @@
-Example [page](https://tr.wikipedia.org/wiki/Abadan_(anlam_ayrımı)):
-> **Abadan (anlam ayrımı)**
-> 
-> Abadan, aşağıdaki anlamlara gelebilir:
-> 
-> * Abadan, İran'da bir şehir
-> * Abadan, Türkmenistan, Türkmenistan'da bir şehir
-> * Abadan şehristanı, İran'ın Huzistan Eyaleti'nde bir şehristan
-> * Abadan, Çubuk; Ankara'nın Çubuk ilçesine bağlı bir köy
-> * Abadan Havalimanı, İran'ın Abadan şehrinde bulunan bir havalimanı
-> 
-> Kişiler
-> 
-> * Ayşegül Abadan, Türk piyanist (d. 1980, Ankara)
-> * Nermin Abadan Unat, Türk yazar, çevirmen, hukukçu, sosyolog
-> * Oğuz Abadan, Türk müzisyen (d. 1950, Ankara)
-> * Yavuz Abadan, Türk anayasa profesörü (1905 Eskişehir/1967 Ankara)
+
+The following example [page](https://tr.wikipedia.org/wiki/Abadan_(anlam_ayrımı)) will be used in some of the following definitions.
+
+**Abadan (anlam ayrımı)**
+
+Abadan, may have the following meanings according to Turkish Wikipedia (vikipedi):
+
+Some locations:
+* Abadan, İran'da bir şehir
+* Abadan, Türkmenistan, Türkmenistan'da bir şehir
+* Abadan şehristanı, İran'ın Huzistan Eyaleti'nde bir şehristan
+* Abadan, Çubuk; Ankara'nın Çubuk ilçesine bağlı bir köy
+
+An airport in a location:
+* Abadan Havalimanı, İran'ın Abadan şehrinde bulunan bir havalimanı
+
+Persons:
+* Ayşegül Abadan, Türk piyanist (d. 1980, Ankara)
+* Nermin Abadan Unat, Türk yazar, çevirmen, hukukçu, sosyolog
+* Oğuz Abadan, Türk müzisyen (d. 1950, Ankara)
+* Yavuz Abadan, Türk anayasa profesörü (1905 Eskişehir/1967 Ankara)
 
 Proposed Terms:
 
-* **Disambiguation Term**: is a phrase such that there exists a Wikipedia disambiguation page for this phrase. In the example above, *Abadan* is a disambiguation term.
-* **Candidate**: is a phrase such that a Disambiguation Term may be used in someplace in the world for this phrase. In the example, *Ayşegül Abadan*, *Oğuz Abadan*, *Abadan Havalimanı*, *Abadan, Çubuk* are Candidates.
+* **Ambiguous term**: a term for which a Wikipedia disambiguation page exists. In the example above, *Abadan* is a an ambiguous term.
+* **Candidate term**: a term that may be **the intended meaning** for an occurrence of an ambiguous term within an context. In the above example, *Ayşegül Abadan*, *Oğuz Abadan*, *Abadan Havalimanı*, *Abadan, Çubuk* are candidate terms that are identified from Wikipedia disambiguation pages.
