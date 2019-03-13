@@ -34,5 +34,6 @@ Persons:
 
 * **Entity**
 * **Entity Type**
-  * Person   -- PER
+  * Person   --  description ... denoted by  PER ... example
+  * Organization -- description ... denoted by ORG ... example
 * **Candidate term**: a term that may be **the intended meaning** for an occurrence of an ambiguous term within an context. In the above example, *Ayşegül Abadan*, *Oğuz Abadan*, *Abadan Havalimanı*, *Abadan, Çubuk* are candidate terms that are identified from Wikipedia disambiguation pages.
