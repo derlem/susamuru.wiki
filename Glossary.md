@@ -31,4 +31,8 @@ Persons:
 ## Glossary terms:
 
 * **Ambiguous term**: a term for which a Wikipedia disambiguation page exists. In the example above, *Abadan* is a an ambiguous term.
+
+* **Entity**
+* **Entity Type**
+  * Person   -- PER
 * **Candidate term**: a term that may be **the intended meaning** for an occurrence of an ambiguous term within an context. In the above example, *Ayşegül Abadan*, *Oğuz Abadan*, *Abadan Havalimanı*, *Abadan, Çubuk* are candidate terms that are identified from Wikipedia disambiguation pages.
