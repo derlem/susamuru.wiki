@@ -12,3 +12,7 @@ Xml dump doesn't contain the referencing pages information. That's why we need t
 
 # Statistics
 There are 869719 pages in the trwiki 01/04/19 dump.
+
+Map construction takes:  196.45408964157104  seconds. (We need to do it one time only, For writing the XML Dump into memory.)
+One vdt link search takes:  1.8873939514160156  seconds. (We have 70467 vdt.) 
+In approximately 38 hours we can be done. 
