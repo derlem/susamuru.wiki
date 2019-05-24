@@ -1,4 +1,5 @@
-```@inproceedings{sekine-etal-2002-extended,
+```
+{ @inproceedings{sekine-etal-2002-extended,
     title = "Extended Named Entity Hierarchy",
     author = "Sekine, Satoshi  and
       Sudo, Kiyoshi  and
